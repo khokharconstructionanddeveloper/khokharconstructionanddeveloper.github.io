@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khokhar Construction and Developer | Coming Soon</title>
+  <meta name="description" content="Khokhar Construction and Developer: construction and property development in Pakistan. Our new website is coming soon.">
+  <meta property="og:title" content="Khokhar Construction and Developer">
+  <meta property="og:description" content="Building with quality and trust. Our new website is coming soon.">
+  <meta property="og:url" content="https://khokharconstructionanddeveloper.pk/">
+  <meta name="theme-color" content="#14213d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213d'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23f2a900' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --navy: #14213d;
+      --navy-2: #1d2d50;
+      --gold: #f2a900;
+      --text: #eef1f6;
+      --muted: #a9b3c6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        repeating-linear-gradient(135deg, rgba(242,169,0,0.05) 0 2px, transparent 2px 28px),
+        radial-gradient(1200px 600px at 80% -10%, var(--navy-2), transparent 70%),
+        var(--navy);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .stripe {
+      height: 10px;
+      background: repeating-linear-gradient(-45deg, var(--gold) 0 18px, #111 18px 36px);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+    }
+    .card { max-width: 760px; text-align: center; }
+    .logo {
+      width: 84px; height: 84px; margin: 0 auto 28px;
+      border-radius: 18px;
+      background: var(--gold);
+      color: var(--navy);
+      display: grid; place-items: center;
+      font-size: 46px; font-weight: 800;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 13px;
+      color: var(--gold);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: clamp(30px, 6vw, 52px);
+      line-height: 1.1;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+    .lead {
+      font-size: clamp(16px, 2.4vw, 19px);
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0 auto 34px;
+      max-width: 600px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 12px 26px;
+      border: 2px solid var(--gold);
+      border-radius: 999px;
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+    .services {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 10px 22px;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 15px;
+      list-style: none;
+    }
+    .services li::before { content: "■"; color: var(--gold); margin-right: 8px; font-size: 10px; vertical-align: 2px; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+  </style>
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+  <main>
+    <div class="card">
+      <div class="logo" aria-hidden="true">K</div>
+      <p class="eyebrow">Construction &amp; Development</p>
+      <h1>Khokhar Construction and Developer</h1>
+      <p class="lead">Building homes, commercial spaces and communities across Pakistan with quality, integrity and on-time delivery. Our new website is under construction.</p>
+      <span class="badge">Coming Soon</span>
+      <ul class="services">
+        <li>Residential Construction</li>
+        <li>Commercial Projects</li>
+        <li>Property Development</li>
+        <li>Renovation</li>
+      </ul>
+    </div>
+  </main>
+  <footer>&copy; <span id="y">2026</span> Khokhar Construction and Developer. All rights reserved.</footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
